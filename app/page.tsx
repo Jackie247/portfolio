@@ -4,8 +4,8 @@ import { Desktop } from "./components/Preview";
 
 const featured = {
   client: "Tractor Supply Company",
-  title: "Checkout Login Optimisation",
-  video: undefined,
+  title: "Scout AI Rec Zone",
+  video: "/videos/gg213_vid1.mp4",
 };
 
 export default function Home() {

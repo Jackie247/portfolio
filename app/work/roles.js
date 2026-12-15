@@ -6,6 +6,13 @@ export const roles = [
     clients: ["Tractor Supply Company", "AO"],
     projects: [
       {
+        title: "Scout AI Rec Zone",
+        client: "Tractor Supply Company",
+        description:
+          "Built an interface that uses Tractor Supply's AI to surface product recommendations across the site, including the homepage, PLPs and CLPs. Shoppers talk to the AI directly through generated prompts, which it uses to find alternative products for them.",
+        videos: {mobile: "/videos/gg213_vid2.mp4", desktop: "/videos/gg213_vid1.mp4"},
+      },
+      {
         title: "Checkout Login Optimisation",
         client: "Tractor Supply Company",
         description:
@@ -18,13 +25,6 @@ export const roles = [
         description:
           "Redesigned the product listing page experience by introducing a hero banner and additional product banners, improving content visibility and creating a more engaging shopping experience.",
         videos: { mobile: "/videos/gg_vid2.mp4" },
-      },
-      {
-        title: "E-commerce Experimentation",
-        client: "Tractor Supply Company",
-        description:
-          "Developed and tested customer-facing UI experiments using React and TypeScript, working across product detail pages, product listings, cart and checkout for major e-commerce clients including Tractor Supply Company and AO.",
-        videos: { mobile: "/videos/gg_vid3.mp4" },
       },
     ],
   },
