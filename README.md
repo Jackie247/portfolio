@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Jackie Yu: Portfolio
 
-## Getting Started
+My personal portfolio site, with commercial frontend work, past roles and side projects.
 
-First, run the development server:
+**Live site:** https://portfolio-hightowel.vercel.app
+
+## What's on it
+
+- **Experience**: roles at Good Growth, Source Mogul and CodeClan. Client projects are shown as screen recordings inside phone, tablet and desktop frames, so each one plays at the size that suits your viewport.
+- **Projects**: personal projects, with live links where they're deployed.
+- **Light and dark mode**, with the toggle in the top bar.
+
+## Tech stack
+
+- [Next.js 16](https://nextjs.org) (App Router) and React 19
+- TypeScript
+- Tailwind CSS v4
+- [Motion](https://motion.dev) for page and list animations
+- `next-themes` for dark mode
+- Deployed on Vercel, with Vercel Analytics
+
+## Things worth looking at
+
+- `app/components/Preview.jsx`: the device-frame component. It picks the phone, tablet or desktop recording for the current breakpoint, and falls back to the phone frame when a project only has a mobile recording.
+- `app/work/`: the Experience page. The role data lives in `roles.js`, separate from the list and detail components, so I can add a role or project without touching any UI code.
+- `app/components/Results.jsx`: the impact-metric tiles shown on role pages.
+
+## Running locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Other scripts:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build   # production build
+npm run lint    # ESLint
+```
