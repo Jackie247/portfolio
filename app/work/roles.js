@@ -20,13 +20,17 @@ export const roles = [
         client: "Tractor Supply Company",
         description:
           "Redesigned the checkout login experience for Tractor Supply Company, bringing sign-in directly into the checkout flow. Users can clearly choose to continue as a guest or sign in to sync their cart, making the available options more visible and accessible.",
-        videos: { mobile: "/videos/gg_vid1.mp4" },
+        videos: {
+          mobile: "/videos/gg189_vid2.mp4",
+          desktop: "/videos/gg189_vid1.mp4",
+        },
       },
       {
         title: "Product Listing Page Redesign",
         client: "Tractor Supply Company",
         description:
           "Redesigned the product listing page experience by introducing a hero banner and additional product banners, improving content visibility and creating a more engaging shopping experience.",
+        videos: { mobile: "/videos/gg204_vid2.mp4" },
       },
     ],
   },
