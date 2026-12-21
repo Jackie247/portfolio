@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import Results from "../components/Results";
 
 export default function RoleList({ roles, onSelect }) {
   return (
@@ -69,6 +70,7 @@ function Role({ role, divider }) {
           {role.description}
         </span>
       )}
+      <Results results={role.results} className="mt-3" />
     </span>
   );
 }

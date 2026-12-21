@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import Preview from "../components/Preview";
+import Results from "../components/Results";
 
 export default function RoleDetail({ role }) {
   return (
@@ -111,6 +112,7 @@ function Projects({ role }) {
                 <p className="mt-2 leading-relaxed text-muted">
                   {project.description}
                 </p>
+                <Results results={project.results} className="mt-4" />
               </motion.div>
             </AnimatePresence>
 
@@ -157,6 +159,9 @@ function ProjectList({
                   <span className="mt-1.5 block leading-relaxed text-muted">
                     {item.description}
                   </span>
+                )}
+                {active && showDescription && (
+                  <Results results={item.results} className="mt-3" />
                 )}
               </span>
             </button>

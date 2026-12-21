@@ -1,5 +1,14 @@
-export default function Preview({ videos, title }) {
+export default function Preview({ videos = {}, title }) {
   const { mobile, tablet, desktop } = videos;
+
+  // Only a phone recording: show the phone at every viewport
+  if (!tablet && !desktop) {
+    return (
+      <div className="flex w-full justify-center">
+        <Phone src={mobile} title={title} />
+      </div>
+    );
+  }
 
   return (
     <div className="w-full">
@@ -19,7 +28,13 @@ export default function Preview({ videos, title }) {
 }
 
 function Video({ src, title }) {
-  if (!src) return null;
+  if (!src) {
+    return (
+      <div className="flex h-full w-full items-center justify-center bg-neutral-900 px-6 text-center text-sm font-medium text-neutral-400">
+        Recording coming soon
+      </div>
+    );
+  }
 
   return (
     <video

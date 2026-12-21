@@ -10,7 +10,10 @@ export const roles = [
         client: "Tractor Supply Company",
         description:
           "Built an interface that uses Tractor Supply's AI to surface product recommendations across the site, including the homepage, PLPs and CLPs. Shoppers talk to the AI directly through generated prompts, which it uses to find alternative products for them.",
-        videos: {mobile: "/videos/gg213_vid2.mp4", desktop: "/videos/gg213_vid1.mp4"},
+        videos: {
+          mobile: "/videos/gg213_vid2.mp4",
+          desktop: "/videos/gg213_vid1.mp4",
+        },
       },
       {
         title: "Checkout Login Optimisation",
@@ -24,7 +27,6 @@ export const roles = [
         client: "Tractor Supply Company",
         description:
           "Redesigned the product listing page experience by introducing a hero banner and additional product banners, improving content visibility and creating a more engaging shopping experience.",
-        videos: { mobile: "/videos/gg_vid2.mp4" },
       },
     ],
   },
@@ -35,6 +37,10 @@ export const roles = [
     previousRole: { role: "Junior Developer", dates: "2022 - 2023" },
     description:
       "Developed and maintained backend systems, REST APIs and web crawlers using JavaScript, TypeScript, Node.js, Express, MongoDB and Python. Managed production crawler jobs through PM2, debugged issues, reviewed code and coordinated outsourced developers. Led the migration from Apify to Scrapy, saving approximately $3,000 per month, while optimising proxy usage to reduce costs by a further $1,000 per month.",
+    results: [
+      { value: "$3k/mo", label: "Saved migrating from Apify to Scrapy" },
+      { value: "$1k/mo", label: "Cut from proxy costs" },
+    ],
   },
   {
     company: "CodeClan",
