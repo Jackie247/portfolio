@@ -20,6 +20,9 @@ export const roles = [
         client: "Tractor Supply Company",
         description:
           "Redesigned the checkout login experience for Tractor Supply Company, bringing sign-in directly into the checkout flow. Users can clearly choose to continue as a guest or sign in to sync their cart, making the available options more visible and accessible.",
+        results: [
+          { value: "+66%", label: "Sign-in rate, shipped to production" },
+        ],
         videos: {
           mobile: "/videos/gg189_vid2.mp4",
           desktop: "/videos/gg189_vid1.mp4",
